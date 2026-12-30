@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tjdgml1000.github.io/tripsplit/sitemap.xml

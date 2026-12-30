@@ -1,0 +1,17 @@
+{
+  "name": "트립스플릿 — 일본 여행 환전 정산 계산기 · 해외여행 더치페이 최소송금",
+  "short_name": "트립스플릿",
+  "description": "일본 여행 환전·엔화 정산과 해외여행 더치페이 최소송금을 계산하는 무료 여행 경비 정산기",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a1220",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

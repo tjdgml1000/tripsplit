@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>트립스플릿 — 일본 여행 환전 정산 계산기 · 해외여행 더치페이 최소송금</title>
+  <meta name="description" content="일본 여행 환전 정산 계산기 트립스플릿. 엔화·달러 등 통화별 여행 경비를 원화로 환산해 해외여행 더치페이와 최소송금 횟수 정산안을 만들어 주는 무료 계산기. 환율 수정, 일부 분담, 결과 링크 공유를 지원합니다.">
+  <meta name="theme-color" content="#0a1220" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f3f6f9" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <meta name="robots" content="index,follow">
+  <meta name="author" content="TripSplit">
+
+  <link rel="canonical" href="https://tjdgml1000.github.io/tripsplit/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TripSplit">
+  <meta property="og:title" content="트립스플릿 — 일본 여행 환전 정산 계산기 · 해외여행 더치페이 최소송금">
+  <meta property="og:description" content="일본 여행 환전·엔화 정산과 해외여행 더치페이 최소송금을 한 번에. 통화·환율·1명 제외 빠른 선택까지, 최소 송금 횟수로 정산하고 링크로 공유하세요.">
+  <meta property="og:url" content="https://tjdgml1000.github.io/tripsplit/">
+  <meta property="og:image" content="https://tjdgml1000.github.io/tripsplit/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TripSplit 트립스플릿 — 해외여행 경비 정산 계산기">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="트립스플릿 — 일본 여행 환전 정산 계산기 · 해외여행 더치페이 최소송금">
+  <meta name="twitter:description" content="해외여행 더치페이 최소송금 정산 계산기. 일본 여행 환전·엔화 지출을 원화로 환산해 최소 송금으로 정리하고 링크로 공유하세요.">
+  <meta name="twitter:image" content="https://tjdgml1000.github.io/tripsplit/og-image.png">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- 구조화 데이터: WebApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "트립스플릿 (TripSplit KR)",
+    "alternateName": "일본 여행 환전 정산 계산기 · 해외여행 더치페이 최소송금",
+    "softwareVersion": "1.1",
+    "url": "https://tjdgml1000.github.io/tripsplit/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "inLanguage": ["ko", "en"],
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+    "description": "일본 여행 환전 정산 계산기 트립스플릿. 해외여행 경비를 JPY·USD·EUR·TWD·THB·KRW로 입력하면 원화로 환산해 1인 부담과 최소 송금 횟수(최대 n−1건)의 정산안을 계산하는 무료 웹 앱. 환율 수정, 일부 분담(제외할 사람 1탭 토글), URL 링크 공유, 정산 텍스트 복사, 한국어/English를 지원한다.",
+    "featureList": [
+      "일본 여행 환전 정산 계산기 — 엔화(100엔 기준)·달러 등 6개 통화 입력과 수동 환율 수정",
+      "해외여행 더치페이 최소송금 — 그리디 최소 송금 정산 (최대 n−1건, 원화 기준)",
+      "영수증 항목별 1명 제외 빠른 선택(제외할 사람 토글 칩 · 전원 버튼)",
+      "누가 냈는지·누구와 나누는지(전체 또는 일부) 지정",
+      "서버 없는 URL 해시 공유 링크",
+      "카카오톡용 정산 요약 텍스트 복사",
+      "한국어 / English, 다크 / 라이트 테마"
+    ]
+  }
+  </script>
+
+  <!-- 구조화 데이터: FAQPage (기본 언어: 한국어) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "여러 통화로 낸 여행 경비도 정산할 수 있나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "네. JPY(엔), USD(달러), EUR(유로), TWD(대만 달러), THB(바트), KRW(원) 6개 통화로 낸 지출을 입력하면 내장된 참고 환율로 원화로 환산해 계산합니다. 기본 환율은 2026년 12월 30일 매매기준율 기준이며, 실제 결제에 적용된 환율로 직접 고칠 수 있습니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "최소 송금 계산은 어떻게 하나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "각자 낸 돈에서 각자 부담할 돈을 뺀 순액을 구한 뒤, 받을 사람(양수)과 낼 사람(음수)을 큰 금액부터 짝지어 서로 상계합니다. 이렇게 하면 인원이 n명일 때 송금이 최대 n−1건을 넘지 않습니다. 예를 들어 3명이면 보통 2건 이하의 송금으로 정산이 끝납니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "반올림 차이는 어떻게 처리하나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "지출 금액을 원화로 바꿀 때 1원 단위로 반올림하고, 그 지출을 나눌 때 1인 부담은 내림합니다. 나누어떨어지지 않고 남는 1원 미만의 나머지는 결제자가 더 부담합니다. 결제자가 분담 대상에 없는 지출은 분담 순서대로 1원씩 더합니다. 그래서 부담 합계는 항상 총지출과 정확히 같습니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "정산 결과를 친구에게 공유하려면 어떻게 하나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "정산 결과의 '결과 링크 복사' 버튼을 누르면 정산 내역 전체가 담긴 주소가 복사됩니다. 링크를 받은 사람이 열면 서버 없이도 같은 인원과 지출 내역이 그대로 열립니다. 카카오톡 단톡방에 바로 붙여넣을 수 있는 정산 요약 문구는 '정산 텍스트 복사'로 복사할 수 있습니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "입력한 정보가 서버로 전송되나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "아니요. 모든 계산과 링크 생성은 지금 보고 있는 브라우저 안에서만 처리되며, 외부 API나 서버로 보내는 데이터가 없습니다. 자동 저장은 이 브라우저의 localStorage에만 남고, 공유 링크에 담긴 정산 내역도 주소(URL 해시)에 들어 있을 뿐 서버에 저장되지 않습니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "일부 사람만 나누는 지출도 정산되나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "네. 각 지출마다 결제한 사람 1명과 나눌 사람을 자유롭게 지정할 수 있습니다. 예를 들어 숙소는 3명이 나누고, 술·디저트·면세품처럼 한 명만 빠지는 항목은 '제외할 사람' 칩에서 그 이름을 한 번 탭하면 끝납니다. '전원' 버튼으로 모두 나누게 되돌리고, 직접 선택 칩으로 세부 조정도 할 수 있습니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "일본 여행 환전 정산 계산기는 어떻게 쓰나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "일본 여행에서 엔화(JPY)로 낸 식비·교통비·숙소비를 원화로 환산해 정산할 때 쓰면 됩니다. 100엔 기준 환율이 기본으로 들어 있어 엔화 지출을 그대로 입력하면 되고, 실제 환전한 환율(예: 100엔 = 830원)로 고치면 더 정확합니다. 남은 엔화를 나눠 갖거나 여행 경비를 더치페이할 때도 원화 기준으로 정산금을 계산합니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "해외여행 더치페이를 최소송금으로 정리하려면 어떻게 하나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "통화별 여행 경비와 결제한 사람을 입력하면, 받을 사람과 낼 사람을 큰 금액부터 상계해 최소송금(최대 n−1건)으로 끝나는 송금 목록을 만들어 줍니다. 4명이면 최대 3건, 3명이면 보통 2건 이하로 해외여행 더치페이 정산이 끝나고, 결과는 링크나 카카오톡용 텍스트로 바로 공유할 수 있습니다." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="TripSplit 트립스플릿">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="15" fill="url(#brandGrad)"></rect>
+          <path d="M17 24h27l-6-6" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M47 40H20l6 6" fill="none" stroke="#fde68a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#14b8a6"></stop>
+              <stop offset="1" stop-color="#0f766e"></stop>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="brand-name" data-i18n="brand">트립스플릿</span>
+      </a>
+      <div class="top-controls">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="다크/라이트 테마 바꾸기" data-i18n-aria="themeAria">
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+        </button>
+        <button type="button" class="pill-btn" id="langToggle" aria-label="영어로 보기" data-i18n-aria="langAria">EN</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <h1 data-i18n="h1">해외여행 경비 정산 계산기</h1>
+        <p class="lead" data-i18n="lead">일본 여행 환전 정산 계산기 — 엔화·달러 등 여러 통화로 섞어 낸 여행 경비를 원화로 환산하고, 해외여행 더치페이를 가장 적은 송금 횟수(최소송금)로 끝내는 정산안을 만들어 드려요. 가입도 서버 저장도 없어요.</p>
+        <ul class="hero-points">
+          <li data-i18n="point1">6개 통화 · 환율 수정</li>
+          <li data-i18n="point2">일부만 나누기</li>
+          <li data-i18n="point3">최소 송금 정산</li>
+          <li data-i18n="point4">링크로 공유</li>
+        </ul>
+      </section>
+
+      <div class="layout">
+        <div class="col-setup">
+          <!-- 1. 여행 인원 -->
+          <section class="card" aria-labelledby="peopleTitle">
+            <div class="card-head">
+              <span class="step" aria-hidden="true">1</span>
+              <h2 id="peopleTitle" data-i18n="peopleTitle">여행 인원</h2>
+            </div>
+            <p class="card-desc" data-i18n="peopleDesc">같이 여행한 사람 이름을 넣어 주세요. 이름 옆 × 를 누르면 뺄 수 있어요. (최대 12명)</p>
+            <ul class="people-list" id="peopleList"></ul>
+            <div class="add-row">
+              <label class="sr-only" for="personInput" data-i18n="personInputLabel">새 사람 이름</label>
+              <input type="text" id="personInput" class="input" maxlength="12" placeholder="이름 (예: 지민)" data-i18n-placeholder="personPlaceholder" autocomplete="off" enterkeyhint="done">
+              <button type="button" class="btn btn--ghost" id="addPersonBtn" data-i18n="addPerson">추가</button>
+            </div>
+            <p class="form-msg" id="personMsg" role="alert"></p>
+            <div class="card-actions">
+              <button type="button" class="btn btn--soft btn--sm" id="presetBtn">
+                <span aria-hidden="true">🎌</span>
+                <span data-i18n="presetBtn">나고야 3인 여행 예시</span>
+              </button>
+              <button type="button" class="btn btn--text btn--sm" id="resetBtn" data-i18n="resetBtn">새로 시작</button>
+            </div>
+          </section>
+
+          <!-- 2. 통화·환율 -->
+          <section class="card" aria-labelledby="rateTitle">
+            <div class="card-head">
+              <span class="step" aria-hidden="true">2</span>
+              <h2 id="rateTitle" data-i18n="rateTitle">통화·환율</h2>
+            </div>
+            <p class="card-desc" id="rateDesc" data-i18n="rateDesc">기본 참고 환율이 들어 있어요. 실제 결제에 적용된 환율로 자유롭게 고치세요.</p>
+            <div class="rate-list" id="rateList"></div>
+            <div class="card-actions">
+              <button type="button" class="btn btn--text btn--sm" id="resetRatesBtn" data-i18n="resetRatesBtn">기본 환율로 되돌리기</button>
+            </div>
+          </section>
+
+          <!-- 3. 지출 추가 -->
+          <section class="card" aria-labelledby="expenseTitle">
+            <div class="card-head">
+              <span class="step" aria-hidden="true">3</span>
+              <h2 id="expenseTitle" data-i18n="expenseTitle">지출 추가</h2>
+            </div>
+            <form id="expenseForm" novalidate autocomplete="off">
+              <div class="field-row">
+                <div class="field field--grow">
+                  <label for="expLabel" data-i18n="expLabel">항목</label>
+                  <input type="text" id="expLabel" class="input" maxlength="40" placeholder="예: 숙소, 식사, 교통" data-i18n-placeholder="expLabelPh">
+                </div>
+                <div class="field field--cur">
+                  <label for="expCur" data-i18n="expCur">통화</label>
+                  <select id="expCur" class="input select"></select>
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field field--grow">
+                  <label for="expAmount" data-i18n="expAmount">금액</label>
+                  <div class="amount-box">
+                    <span class="amount-symbol" id="amountSymbol" aria-hidden="true">¥</span>
+                    <input type="text" id="expAmount" class="amount-input" inputmode="decimal" placeholder="0" data-i18n-placeholder="expAmountPh" enterkeyhint="done">
+                  </div>
+                </div>
+                <div class="field field--payer">
+                  <label for="expPayer" data-i18n="expPayer">결제한 사람</label>
+                  <select id="expPayer" class="input select"></select>
+                </div>
+              </div>
+
+              <fieldset class="split-box">
+                <legend><span data-i18n="splitLegend">나눌 사람</span> <span class="split-count" id="splitCount" aria-live="polite"></span></legend>
+                <div class="split-tools">
+                  <button type="button" class="chip-mini chip-mini--all" id="splitAll" data-i18n="splitAll">전원</button>
+                  <button type="button" class="chip-mini" id="splitNone" data-i18n="splitNone">없음</button>
+                  <span class="split-hint" data-i18n="excludeHint">1명만 빠질 때 이름 한 번 탭</span>
+                </div>
+                <div class="exclude-row">
+                  <span class="exclude-label" id="excludeLegend" data-i18n="excludeLegend">제외할 사람</span>
+                  <div class="exclude-chips" id="excludeChips" role="group" aria-labelledby="excludeLegend"></div>
+                </div>
+                <div class="split-detail">
+                  <span class="split-sub-label" data-i18n="splitDetailLabel">직접 선택</span>
+                  <div class="split-checks" id="splitChecks"></div>
+                </div>
+              </fieldset>
+
+              <p class="form-msg" id="expMsg" role="alert"></p>
+              <div class="form-btns">
+                <button type="submit" class="btn btn--primary" id="expSubmit" data-i18n="expAdd">지출 추가</button>
+                <button type="button" class="btn btn--ghost" id="expCancel" data-i18n="cancel" hidden>취소</button>
+              </div>
+            </form>
+
+            <div class="expense-list-wrap">
+              <h3 class="sub-title">
+                <span data-i18n="expListTitle">지출 내역</span>
+                <span class="count" id="expCount">0</span>
+              </h3>
+              <ul class="expense-list" id="expenseList"></ul>
+              <p class="empty" id="expEmpty" data-i18n="expEmpty">아직 지출이 없어요. 위에서 첫 지출을 추가해 보세요.</p>
+            </div>
+          </section>
+        </div>
+
+        <div class="col-result">
+          <!-- 4. 정산 결과 -->
+          <section class="card card--result" id="resultSection" aria-labelledby="resultTitle">
+            <div class="card-head">
+              <span class="step" aria-hidden="true">4</span>
+              <h2 id="resultTitle" data-i18n="resultTitle">정산 결과</h2>
+            </div>
+
+            <div id="resultEmpty" class="empty-result">
+              <p class="empty-emoji" aria-hidden="true">🧾</p>
+              <p data-i18n="resultEmpty">지출을 추가하면 여기에 정산 결과가 나타나요.</p>
+            </div>
+
+            <div id="resultBody" hidden>
+              <div class="totals">
+                <span class="total-label" data-i18n="totalLabel">총 지출</span>
+                <strong class="total-value" id="totalKrw">0원</strong>
+                <div class="total-sub" id="totalForeign"></div>
+                <div class="total-meta">
+                  <span><span data-i18n="peopleCountLabel">인원</span> <strong id="resultPeople">3</strong><span data-i18n="peopleUnit">명</span></span>
+                  <span><span data-i18n="avgLabel">1인 평균</span> <strong id="avgKrw">0원</strong></span>
+                </div>
+              </div>
+
+              <div class="result-block" aria-live="polite">
+                <h3 class="sub-title" data-i18n="membersTitle">사람별 정산</h3>
+                <ul class="member-list" id="memberList"></ul>
+
+                <h3 class="sub-title" id="transfersTitle">송금할 내역</h3>
+                <p class="transfers-sub" id="transfersSub"></p>
+                <ol class="transfer-list" id="transferList"></ol>
+              </div>
+
+              <p class="result-note" data-i18n="resultNote">참고용 계산이에요. 환율·반올림 방식에 따라 실제와 조금 다를 수 있어요.</p>
+              <div class="result-actions">
+                <button type="button" class="btn btn--primary" id="copyLinkBtn" data-i18n="copyLink">결과 링크 복사</button>
+                <button type="button" class="btn btn--soft" id="copyTextBtn" data-i18n="copyText">정산 텍스트 복사</button>
+              </div>
+              <p class="link-note" data-i18n="linkNote">링크에는 이 정산 내역이 담겨 있어요. 서버에는 저장되지 않아요.</p>
+            </div>
+          </section>
+
+          <!-- FAQ -->
+          <section class="faq" aria-labelledby="faqTitle">
+            <h2 class="faq-title" id="faqTitle" data-i18n="faqTitle">자주 묻는 질문</h2>
+
+            <details class="faq-item">
+              <summary><span data-i18n="q1">여러 통화로 낸 여행 경비도 정산할 수 있나요?</span></summary>
+              <p data-i18n="a1">네. JPY(엔), USD(달러), EUR(유로), TWD(대만 달러), THB(바트), KRW(원) 6개 통화로 낸 지출을 입력하면 내장된 참고 환율로 원화로 환산해 계산합니다. 기본 환율은 2026년 12월 30일 매매기준율 기준이며, 실제 결제에 적용된 환율로 직접 고칠 수 있습니다.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary><span data-i18n="q2">최소 송금 계산은 어떻게 하나요?</span></summary>
+              <p data-i18n="a2">각자 낸 돈에서 각자 부담할 돈을 뺀 순액을 구한 뒤, 받을 사람(양수)과 낼 사람(음수)을 큰 금액부터 짝지어 서로 상계합니다. 이렇게 하면 인원이 n명일 때 송금이 최대 n−1건을 넘지 않습니다. 예를 들어 3명이면 보통 2건 이하의 송금으로 정산이 끝납니다.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary><span data-i18n="q3">반올림 차이는 어떻게 처리하나요?</span></summary>
+              <p data-i18n="a3">지출 금액을 원화로 바꿀 때 1원 단위로 반올림하고, 그 지출을 나눌 때 1인 부담은 내림합니다. 나누어떨어지지 않고 남는 1원 미만의 나머지는 결제자가 더 부담합니다. 결제자가 분담 대상에 없는 지출은 분담 순서대로 1원씩 더합니다. 그래서 부담 합계는 항상 총지출과 정확히 같습니다.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary><span data-i18n="q4">정산 결과를 친구에게 공유하려면 어떻게 하나요?</span></summary>
+              <p data-i18n="a4">정산 결과의 '결과 링크 복사' 버튼을 누르면 정산 내역 전체가 담긴 주소가 복사됩니다. 링크를 받은 사람이 열면 서버 없이도 같은 인원과 지출 내역이 그대로 열립니다. 카카오톡 단톡방에 바로 붙여넣을 수 있는 정산 요약 문구는 '정산 텍스트 복사'로 복사할 수 있습니다.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary><span data-i18n="q5">입력한 정보가 서버로 전송되나요?</span></summary>
+              <p data-i18n="a5">아니요. 모든 계산과 링크 생성은 지금 보고 있는 브라우저 안에서만 처리되며, 외부 API나 서버로 보내는 데이터가 없습니다. 자동 저장은 이 브라우저의 localStorage에만 남고, 공유 링크에 담긴 정산 내역도 주소(URL 해시)에 들어 있을 뿐 서버에 저장되지 않습니다.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary><span data-i18n="q6">일부 사람만 나누는 지출도 정산되나요?</span></summary>
+              <p data-i18n="a6">네. 각 지출마다 결제한 사람 1명과 나눌 사람을 자유롭게 지정할 수 있습니다. 예를 들어 숙소는 3명이 나누고, 술·디저트·면세품처럼 한 명만 빠지는 항목은 '제외할 사람' 칩에서 그 이름을 한 번 탭하면 끝납니다. '전원' 버튼으로 모두 나누게 되돌리고, 직접 선택 칩으로 세부 조정도 할 수 있습니다.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary><span data-i18n="q7">일본 여행 환전 정산 계산기는 어떻게 쓰나요?</span></summary>
+              <p data-i18n="a7">일본 여행에서 엔화(JPY)로 낸 식비·교통비·숙소비를 원화로 환산해 정산할 때 쓰면 됩니다. 100엔 기준 환율이 기본으로 들어 있어 엔화 지출을 그대로 입력하면 되고, 실제 환전한 환율(예: 100엔 = 830원)로 고치면 더 정확합니다. 남은 엔화를 나눠 갖거나 여행 경비를 더치페이할 때도 원화 기준으로 정산금을 계산합니다.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary><span data-i18n="q8">해외여행 더치페이를 최소송금으로 정리하려면 어떻게 하나요?</span></summary>
+              <p data-i18n="a8">통화별 여행 경비와 결제한 사람을 입력하면, 받을 사람과 낼 사람을 큰 금액부터 상계해 최소송금(최대 n−1건)으로 끝나는 송금 목록을 만들어 줍니다. 4명이면 최대 3건, 3명이면 보통 2건 이하로 해외여행 더치페이 정산이 끝나고, 결과는 링크나 카카오톡용 텍스트로 바로 공유할 수 있습니다.</p>
+            </details>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p class="footer-note" data-i18n="footerNote">광고·제휴 없음 · 입력값은 서버로 전송되지 않습니다.</p>
+      <p class="footer-copy">© 2026 TripSplit · <span lang="ko">트립스플릿</span> · <span id="appVersion">v1.1</span></p>
+    </footer>
+  </div>
+
+  <button type="button" class="jump-btn" id="jumpBtn" aria-label="정산 결과로 이동">
+    <span id="jumpText">정산 결과 보기</span>
+    <span aria-hidden="true">↓</span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <p class="noscript">
+      이 계산기는 JavaScript가 필요합니다. 브라우저에서 JavaScript를 켜고 다시 열어 주세요.<br>
+      This calculator needs JavaScript. Please enable JavaScript and reload.
+    </p>
+  </noscript>
+
+  <script src="tripsplit.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
