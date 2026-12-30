@@ -1274,6 +1274,31 @@ button {
   opacity: 0.85;
 }
 
+.footer-tools {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+.footer-tools a {
+  color: var(--accent-ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--accent-soft);
+  text-underline-offset: 2px;
+}
+
+.footer-tools a:hover {
+  text-decoration-color: currentColor;
+}
+
+.footer-sep {
+  margin: 0 0.45em;
+  opacity: 0.55;
+}
+
 /* ---------- Jump button (mobile only) ---------- */
 .jump-btn {
   position: fixed;
